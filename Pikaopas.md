@@ -1,4 +1,4 @@
-# Pikaohjeet Kged-pelieditorin käytölle
+# Pikaopas Kged-pelieditorin käytölle
 
 ### 1. Alla olevasta kuvasta näet editorin pääasialliset toiminnot.
 
