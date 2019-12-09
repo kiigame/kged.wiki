@@ -22,6 +22,7 @@ The following diagram describes the architecture of the React components.
 - [Redux](https://redux.js.org/)
 - [Redux Thunk](https://github.com/reduxjs/redux-thunk)
 - [Formik](https://jaredpalmer.com/formik/)
+- [React Select](https://react-select.com/home)
 - [JSZip](https://stuk.github.io/jszip/)
 - [Bootstrap](https://getbootstrap.com/)
 - [FontAwesome](https://fontawesome.com/)
