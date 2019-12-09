@@ -6,5 +6,5 @@ The app is hosted on Netlify:
 - https://kged.netlify.com (tracks the master branch)
 - https://kged-dev.netlify.com (tracks the develop branch)
 
-For more general information, check the root [README](https://github.com/kiigame/kged/blob/develop/README.md).
+For more general information, check the pages linked in the sidebar of this wiki.
 For build instructions, refer to the the app [README](https://github.com/kiigame/kged/blob/develop/kged/README.md).
