@@ -1,3 +1,7 @@
+## Developing, testing and building
+
+Please refer to the app [README](https://github.com/kiigame/kged/blob/develop/kged/README.md) for information about running the development server, building the production package and running tests.
+
 ## Architecture
 
 ### Application architecture
