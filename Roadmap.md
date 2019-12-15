@@ -9,6 +9,7 @@ This roadmap exists to showcase what features and functionalities have been impl
 * Show furnitures belonging to a room
 * Interactions tab
 * Texts tab
+* Conduct UX evaluation (with end users)
 
 ### Long-term
 * Schema-based [data validation](https://github.com/kiigame/adventure_engine/issues/128)
@@ -19,6 +20,9 @@ This roadmap exists to showcase what features and functionalities have been impl
 * Sequences
 * Player character editing
 * Audio
+* Menu
+* Animations
+* Ready-made assets (images and audio)
 
 ## Completed
 * List/search/add/edit/delete rooms, items and furnitures
